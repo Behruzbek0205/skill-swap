@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill Swap</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="./images/image.png">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!--Navigatsiya qismi-->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <h2>Skill Swap</h2>
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="#home" class="nav-link">Bosh sahifa</a>
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link">Haqida</a>
+        </li>
+        <li class="nav-item">
+          <a href="#skills" class="nav-link">Ko‘nikmalar</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" id="loginBtn">Kirish</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Xush kelibsiz animatsiya -->
+  <div class="welcome-animation" id="welcomeAnimation">
+    <div class="welcome-content">
+      <h1>Skill Swap ga Xush Kelibsiz</h1>
+      <p>Bog‘laning, O‘rganing va Birgalikda O‘sib Boring</p>
+    </div>
+  </div>
+
+  <!-- Asosiy Kontent -->
+  <main>
+    <!-- Qahramon Bo‘lim -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Ko‘nikmalarni Almashing, Aloqalar Quring</h1>
+        <p>Sizga kerakli ko‘nikmaga ega odamlarni toping va o‘z tajribangizni ulashing.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" id="signupBtn">Ro‘yxatdan o‘tish</button>
+          <button class="btn btn-secondary" id="viewBtn">Ko‘nikmalarni ko‘rish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Haqida Bo‘lim -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>Skill Swap haqida</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>Skill Swap odamlarni ularning ko‘nikmalari va o‘rganish maqsadlariga ko‘ra bog‘laydi. Murabbiy toping va o‘z bilimlaringizni ulashing.</p>
+            <p>Bizning platformamiz sizga yordam beradi:</p>
+            <ul>
+              <li>Qiziqish sohangizda murabbiylarni topish</li>
+              <li>O‘z tajribangizni boshqalar bilan ulashish</li>
+              <li>Foydali aloqalar o‘rnatish</li>
+              <li>Hamkorlik orqali yangi ko‘nikmalarni o‘rganish</li>
+            </ul>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <h3>1000+</h3>
+              <p>Faol foydalanuvchilar</p>
+            </div>
+            <div class="stat">
+              <h3>50+</h3>
+              <p>Mavjud ko‘nikmalar</p>
+            </div>
+            <div class="stat">
+              <h3>500+</h3>
+              <p>Muvaffaqiyatli almashinuvlar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ko‘nikmalar Bo‘limi -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2>Ko‘nikma do‘stlar toping</h2>
+        <div class="skills-container">
+          <div class="filters">
+            <div class="filter-group">
+              <label for="skillSelect">Ko‘nikma:</label>
+              <select id="skillSelect">
+                <option value="">Barcha ko‘nikmalar</option>
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python</option>
+                <option value="ai">AI/Machine Learning</option>
+                <option value="sat">SAT tayyorlash</option>
+                <option value="math">Matematika</option>
+                <option value="design">UI/UX Dizayn</option>
+                <option value="marketing">Raqamli Marketing</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="levelSelect">Daraja:</label>
+              <select id="levelSelect">
+                <option value="">Barcha darajalar</option>
+                <option value="good">Yaxshi</option>
+                <option value="medium">O‘rta</option>
+                <option value="hard">Qiyin</option>
+                <option value="expert">Mutaxassis</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" id="filterBtn">Filterni qo‘llash</button>
+          </div>
+          <div class="users-list" id="usersList">
+            <!-- Foydalanuvchilar JS orqali qo‘shiladi -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Oddiy Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Skill Swap</h3>
+          <p>Odamlarni bilim va ko‘nikmalar orqali bog‘laymiz.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Tezkor Havolalar</h4>
+          <ul>
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#about">Haqida</a></li>
+            <li><a href="#skills">Ko‘nikmalar</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Aloqa</h4>
+          <p>Email: info@skillswap.com</p>
+          <p>Telefon: +998 99 123 45 49 </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Skill Swap. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Oddiy Modal oynalar -->
+
+  <!-- Ro‘yxatdan o‘tish / Kirish Modal -->
+  <div class="modal" id="authModal">
+    <div class="modal-content">
+      <span class="close" id="closeAuthModal">&times;</span>
+      <div class="auth-container">
+        <div class="auth-tabs">
+          <button class="auth-tab active" data-tab="signup">Ro‘yxatdan o‘tish</button>
+          <button class="auth-tab" data-tab="login">Kirish</button>
+        </div>
+
+        <!-- Ro‘yxatdan o‘tish Formasi -->
+        <form id="signupForm" class="auth-form active">
+          <h2>Hisob yaratish</h2>
+          <div class="form-group">
+            <label for="signupName">To‘liq ism</label>
+            <input type="text" id="signupName" required>
+          </div>
+          <div class="form-group">
+            <label for="signupEmail">Email</label>
+            <input type="email" id="signupEmail" required>
+          </div>
+          <div class="form-group">
+            <label for="signupPhone">Telefon raqami</label>
+            <input type="tel" id="signupPhone" required>
+          </div>
+          <div class="form-group">
+            <label for="signupPassword">Parol</label>
+            <input type="password" id="signupPassword" required>
+          </div>
+          <button type="submit" class="btn btn-primary">Ro‘yxatdan o‘tish</button>
+        </form>
+
+        <!-- Kirish Formasi -->
+        <form id="loginForm" class="auth-form">
+          <h2>Xush kelibsiz</h2>
+          <div class="form-group">
+            <label for="loginEmail">Email yoki Telefon</label>
+            <input type="text" id="loginEmail" required>
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Parol</label>
+            <input type="password" id="loginPassword" required>
+          </div>
+          <button type="submit" class="btn btn-primary">Kirish</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Oddiy Foydalanuvchi Profil Modal -->
+  <div class="modal" id="profileModal">
+    <div class="modal-content profile-modal">
+      <span class="close" id="closeProfileModal">&times;</span>
+      <div class="profile-container">
+        <div class="profile-header">
+          <div class="profile-avatar">
+            <img src="https://via.placeholder.com/100" alt="Foydalanuvchi rasmi" id="profileAvatar">
+          </div>
+          <div class="profile-info">
+            <h2 id="profileName">Foydalanuvchi ismi</h2>
+            <p id="profileLocation">Joylashuv</p>
+            <div class="profile-skills" id="profileSkills">
+              <!-- Ko‘nikmalar JS orqali qo‘shiladi -->
+            </div>
+          </div>
+        </div>
+        <div class="profile-details">
+          <h3>Haqida</h3>
+          <p id="profileAbout">Foydalanuvchi haqida ma’lumot bu yerda chiqadi.</p>
+        </div>
+        <div class="profile-actions">
+          <button class="btn btn-secondary" id="goBackBtn">Orqaga qaytish</button>
+          <button class="btn btn-primary" id="sendRequestBtn">So‘rov yuborish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Oddiy Tasdiqlash Modal -->
+  <div class="modal" id="confirmModal">
+    <div class="modal-content confirm-modal">
+      <h3>So‘rovni tasdiqlang</h3>
+      <p>So‘rov yubormoqchi ekanligingizga ishonchingiz komilmi?</p>
+      <div class="confirm-actions">
+        <button class="btn btn-secondary" id="confirmNo">Yo‘q</button>
+        <button class="btn btn-primary" id="confirmYes">Ha</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
